@@ -15,7 +15,12 @@ while (true)
 
     switch (choice)
     {
-        // Здесь будут вызовы методов
+       case "1":
+    Console.Write("Введите заметку: ");
+    string note = Console.ReadLine() ?? "";
+    notes.Add(note);
+    Console.WriteLine("Заметка добавлена!");
+    break;
 
         case "0":
             return;
