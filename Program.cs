@@ -15,7 +15,19 @@ while (true)
 
     switch (choice)
     {
-        // Здесь будут вызовы методов
+        case "2":
+    if (notes.Count == 0)
+    {
+        Console.WriteLine("Заметок пока нет.");
+    }
+    else
+    {
+        for (int i = 0; i < notes.Count; i++)
+        {
+            Console.WriteLine($"{i + 1}. {notes[i]}");
+        }
+    }
+    break;
 
         case "0":
             return;
