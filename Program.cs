@@ -15,6 +15,8 @@ while (true)
 
     string choice = Console.ReadLine() ?? "";
 
+    это ошибка
+
     switch (choice)
     {
         case "1":
@@ -93,4 +95,3 @@ while (true)
             Console.WriteLine("Неверный выбор!");
             break;
     }
-}
